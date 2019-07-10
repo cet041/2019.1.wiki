@@ -26,7 +26,8 @@ Bem-Vindos à Página da disciplina CTE041 - Programação de Computadores
   * Expressões (Pg. 56 a 60)
 - Capítulo 3
   * Verdadeiro e Falso em C (Pg. 62)
-  * Comandos de Seleção - "if" (Pg. 62 a 69)
+  * Comandos de Seleção - "if" (Pg. 62 a 69) 
+  * Comandos de Seleção - "switch" (Pg. 69 a 74) **Novo**
 
 
 <a name="bibliografia-e-referencias"></a>
