@@ -27,8 +27,11 @@ Bem-Vindos à Página da disciplina CTE041 - Programação de Computadores
 - Capítulo 3
   * Verdadeiro e Falso em C (Pg. 62)
   * Comandos de Seleção - "if" (Pg. 62 a 69) 
-  * Comandos de Seleção - "switch" (Pg. 69 a 74) **(Novo assunto)**
-  * Comandos de Iteração - O loop "for" (Pg. 74 a 81) **(Novo assunto)**
+  * Comandos de Seleção - "switch" (Pg. 69 a 74) 
+  * Comandos de Iteração - O loop "for" (Pg. 74 a 81)
+  * Estruturas de Dados - Vetores, Matrizes (Pg. 92 a 104) **(Novo Assunto)**
+  * String - Strings (Pg. 96-98) **(Novo Assunto)**
+
 
 
 
